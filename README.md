@@ -80,8 +80,6 @@
 
 ## 🧭 Connect & Quick Actions
 
-[![Website](https://img.shields.io/badge/haviq.dev-F8FAFC?style=for-the-badge&logo=google-chrome&logoColor=0d1117)](https://haviq.dev)
-[![Telegram](https://img.shields.io/badge/@Haaviq-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/Haaviq)
 [![GitHub](https://img.shields.io/badge/github.com%2Fhaviq-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/haviq)
 
 <br/>
